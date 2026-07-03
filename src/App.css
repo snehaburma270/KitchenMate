@@ -1,0 +1,41 @@
+/* App.css */
+
+#root{
+  width:100%;
+  min-height:100vh;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+button{
+  font-family:inherit;
+}
+
+a{
+  text-decoration:none;
+  color:inherit;
+}
+
+img{
+  max-width:100%;
+  display:block;
+}
+
+input,
+button{
+  outline:none;
+}
+
+button{
+  transition:0.3s ease;
+}
+
+button:hover{
+  transform:translateY(-2px);
+}
+
+html{
+  scroll-behavior:smooth;
+}
